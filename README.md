@@ -1,174 +1,57 @@
-<!-- ===================== HERO SECTION ===================== -->
 <div align="center">
 
-  <img
-    src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"
-    width="100%"
-    style="border-radius:12px"
-    alt="Coding Banner"
-  />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=750&lines=Ahmed+Saeed+Zahran;Full-Stack+Developer+%E2%80%94+MERN+%26+TypeScript;Open-Source+Contributor+%E2%80%94+xAI+%2F+Grok" alt="Ahmed Saeed Zahran" />
 
-  <h1>
-    Hi, I'm
-    <a href="https://github.com/ahmedsaeed2515" target="_blank">
-      Ahmed Saeed Zahran
-    </a> 👋
-  </h1>
+**Computer Science student at Cairo University · Full-stack developer · Building open-source tools with Grok**
 
-  <img
-    src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif"
-    width="90%"
-    alt="Animation"
-  />
-
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;TypeScript+Focused+Engineer;Building+Scalable+Web+Systems;Clean+Code+%7C+Strong+Architecture"
-    alt="Typing SVG"
-  />
+<a href="https://ahmed-saeed-zahrandev.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/ahmedsaeedzahran/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://x.com/ahmedsaeed2515"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="mailto:ahmedsaeed2515@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🛠 Featured Project
 
-### I don’t just write code — I engineer maintainable systems.
+<a href="https://github.com/ahmedsaeed2515/grok-subs">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=ahmedsaeed2515&repo=grok-subs&theme=tokyonight&hide_border=true" alt="grok-subs" />
+</a>
 
-- 🎓 Computer Science student at **Cairo University**
-- 🧠 Application Developer focused on **MERN Stack**
-- ⚙️ Strong interest in **TypeScript, System Design, and Architecture**
-- ✨ Passionate about **Clean Code**, performance, and scalable solutions
-- 🤝 Open to **Freelance** & **Internship** opportunities
+**[grok-subs](https://github.com/ahmedsaeed2515/grok-subs)**: turns any video into well-timed SRT/VTT subtitles with Grok Voice Transcribe 2.0, and translates them with Grok 4.7 while keeping every timestamp. Egyptian Arabic support, a Grok Build plugin, and `pip install --pre grok-subs`.
 
 ---
 
-## 🛠 Tech Stack & Tools
+## 🚀 Open Source
+
+| Contribution | Status |
+|---|---|
+| **[xai-org/xai-sdk-python #262](https://github.com/xai-org/xai-sdk-python/pull/262)**: add `grok-4.7` and `grok-4.7-latest` to the SDK's `ChatModel` | ![PR status](https://img.shields.io/github/pulls/detail/state/xai-org/xai-sdk-python/262?style=flat-square) |
+| **[xai-org/xai-sdk-python #263](https://github.com/xai-org/xai-sdk-python/issues/263)**: report retired models still listed in the SDK's type literals | ![Issue status](https://img.shields.io/github/issues/detail/state/xai-org/xai-sdk-python/263?style=flat-square) |
+| **[vercel/ai #26127](https://github.com/vercel/ai/issues/26127)**: missing `grok-imagine-video-1.5-lite` and retired xAI models in the AI SDK catalog | ![Issue status](https://img.shields.io/github/issues/detail/state/vercel/ai/26127?style=flat-square) |
+<!-- LiteLLM: once the PR is open, replace NUMBER (twice) and move this line up into the table:
+| **[BerriAI/litellm #NUMBER](https://github.com/BerriAI/litellm/pull/NUMBER)**: add native xAI (Grok) text-to-speech to LiteLLM | ![PR status](https://img.shields.io/github/pulls/detail/state/BerriAI/litellm/NUMBER?style=flat-square) |
+-->
+
+---
+
+## 🧰 Tech Stack
 
 <div align="center">
-  <img
-    src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,nestjs,mongodb,postgres,redis,docker,git,github,postman,vercel,vscode&perline=8&theme=dark"
-  />
+  <img src="https://skillicons.dev/icons?i=ts,js,python,react,nextjs,nodejs,express,nestjs,mongodb,postgres,redis,docker,git,github,postman,vercel&perline=8&theme=dark" />
 </div>
 
 ---
 
-<!-- ===================== CONTACT & SOCIAL ===================== -->
+## 📊 GitHub Stats
 
 <div align="center">
-
-  <a href="mailto:ahmedsaeed2515@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <a href="https://wa.me/201128968983">
-    <img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/ahmedsaeedzahran/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/ahmedsaeed2515">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="https://ahmed-saeed-zahrandev.vercel.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-  <a href="https://www.instagram.com/ahmed_saeed2515/">
-    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-
-  <a href="https://www.facebook.com/profile.php?id=100069829448156">
-    <img src="https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/>
-  </a>
-
-  <a href="https://x.com/ahmedsaeed2515">
-    <img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
-
-  <img src="https://komarev.com/ghpvc/?username=ahmedsaeed2515&style=for-the-badge"/>
-
+  <img src="https://streak-stats.demolab.com?user=ahmedsaeed2515&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ---
 
 <div align="center">
-
-## 📊 GitHub Activity — Ahmed Saeed Zahran
-
-</div>
-
-<div align="center">
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedsaeed2515&theme=github-compact&hide_border=true&area=true"
-    width="100%"
-    alt="Ahmed Saeed GitHub Activity Graph"
-  />
-
-  <br/><br/>
-
-  <img
-    src="https://streak-stats.demolab.com?user=ahmedsaeed2515&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-
-</div>
-
-
----
-
-## 🎨 Visual Assets & Animations
-
-<div align="center">
-
-  <table>
-    <tr>
-      <td>
-        <img
-          src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"
-          width="280"
-        />
-      </td>
-      <td>
-        <img
-          src="https://user-images.githubusercontent.com/74038190/213910845-af37a709-8995-40d6-be59-724526e3c3d7.gif"
-          width="280"
-        />
-      </td>
-    </tr>
-  </table>
-
-  <img
-    src="https://raw.githubusercontent.com/VishwaGauravIn/Images/f13849bc9989d66c67085313dd606ea978eff0f8/psi-gprm.svg"
-    width="100%"
-  />
-
-</div>
-
----
-
-<div align="center">
-
-  <img
-    src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"
-    width="100%"
-    style="border-radius:12px"
-  />
-
-  <br/>
-
-  <i>“Code is not just written — it is engineered.”</i>
-
-  <br/><br/>
-
-
+<sub>Open to internships and freelance work · Based in Cairo, Egypt</sub>
 </div>
